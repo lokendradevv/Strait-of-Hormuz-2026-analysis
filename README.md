@@ -100,7 +100,3 @@ The cells are designed to run sequentially: earlier cells load and clean the dat
 - The VAR impulse responses are read as **directional** evidence consistent with risk transmission; the event-study asymmetry carries the primary identifying weight.
 
 ---
-
-## Contact
-
-For questions about the analysis or to request the tabulated key-series dataset used for the figures, please open an issue or contact the corresponding author.
